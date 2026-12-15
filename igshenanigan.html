@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Instagram Login — Visual Demo</title>
+<title>lnstagram</title>
 <style>
 :root{color-scheme:dark;--bg:#0c0f12;--panel:#202124;--line:#45484c;--muted:#a8b3c2;--blue:#1877f2;--bright:#0095f6}
 *{box-sizing:border-box}
@@ -12,6 +12,7 @@ body{min-height:100vh;display:flex;flex-direction:column}
 main{flex:1;min-height:710px;display:grid;grid-template-columns:58.4% 41.6%;border-bottom:1px solid #4a4d50}
 .story-side{position:relative;min-width:0;background:#0c0f12;overflow:hidden}
 .ig-mark{position:absolute;left:46px;top:47px;width:60px;height:60px}
+.mobile-ig-mark{display:none}
 .hero{position:absolute;top:148px;left:50%;transform:translateX(-50%);width:min(690px,82%);text-align:center}
 .hero h1{font-size:clamp(29px,2.7vw,43px);font-weight:400;line-height:1.5;letter-spacing:-1.05px;margin:0 auto;max-width:680px}
 .gradient-word{background:linear-gradient(90deg,#ff6245 5%,#ff168c 54%,#c400ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -52,12 +53,15 @@ footer a{color:inherit;text-decoration:none}
  .story-side{display:none}
  .login-side{border:0;align-items:flex-start}
  .login-wrap{margin:70px auto 50px;width:min(546px,88%)}
+ .mobile-ig-mark{display:block;width:54px;height:54px;margin:0 auto 20px}
+ .login-wrap h2{text-align:center}
  .lower-actions{margin-top:48px}
 }
 @media(max-width:520px){
  main{min-height:calc(100vh - 130px)}
  .login-side{background:#0c0f12}
  .login-wrap{margin:48px auto 35px;width:calc(100% - 42px)}
+ .mobile-ig-mark{width:50px;height:50px;margin:0 auto 18px}
  .login-wrap h2{margin-bottom:20px}
  .fields input{height:56px;border-radius:13px}
  .lower-actions{margin-top:48px}
@@ -114,6 +118,12 @@ footer a{color:inherit;text-decoration:none}
  </section>
  <section class="login-side">
   <div class="login-wrap">
+   <svg class="mobile-ig-mark" viewBox="0 0 64 64" aria-hidden="true">
+    <defs><linearGradient id="igMobile" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#ffd76a"/><stop offset=".35" stop-color="#ff543e"/><stop offset=".68" stop-color="#d6249f"/><stop offset="1" stop-color="#7a36ff"/></linearGradient></defs>
+    <rect x="3" y="3" width="58" height="58" rx="17" fill="none" stroke="url(#igMobile)" stroke-width="6"/>
+    <circle cx="32" cy="32" r="13" fill="none" stroke="url(#igMobile)" stroke-width="5.5"/>
+    <circle cx="48" cy="16" r="3.5" fill="#e1309c"/>
+   </svg>
    <h2>Log into Instagram</h2>
    <form id="demoForm">
     <div class="fields">
@@ -169,3 +179,4 @@ document.querySelectorAll('[data-inactive]').forEach(a => a.addEventListener('cl
 </script>
 </body>
 </html>
+```[cite: 1]
